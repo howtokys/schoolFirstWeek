@@ -1,0 +1,5 @@
+[mcp_servers.pinwright]
+command = "C:/Users/shres/Downloads/UE_5.8/Engine/Binaries/ThirdParty/Python3/Win64/python.exe"
+args = ["C:/Users/shres/Downloads/project/schoolFirstWeek/Plugins/PinWright/Content/Python/mcp_proxy.py", "--token-file", "C:/Users/shres/Downloads/project/schoolFirstWeek/Saved/PinWright/gateway-token", "--port-file", "C:/Users/shres/Downloads/project/schoolFirstWeek/Saved/PinWright/gateway-port"]
+startup_timeout_sec = 5.0
+tool_timeout_sec = 300.0
